@@ -24,4 +24,3 @@ Files related to Android phone rooting. All projects will come with both the ori
 ### Rooting Tools:
 - LG G4 Root Inject Script
 - DirtyCow Exploit ADB Root Script (borrowed from XDA Forums)
-
