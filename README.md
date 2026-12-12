@@ -21,6 +21,7 @@ Files related to Android phone rooting. All projects will come with both the ori
 17. TCL ?
 18. TBD ?
 
+
 ### Rooting Tools:
 - LG G4 Root Inject Script
 - DirtyCow Exploit ADB Root Script (borrowed from XDA Forums)
